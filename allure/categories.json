@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Assertion Failures",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*expect.*"
+  },
+  {
+    "name": "Locator Errors",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*locator.*"
+  },
+  {
+    "name": "Timeout Errors",
+    "matchedStatuses": ["broken"],
+    "messageRegex": ".*Timeout.*"
+  }
+]

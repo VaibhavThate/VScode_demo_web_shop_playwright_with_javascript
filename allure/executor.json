@@ -1,0 +1,6 @@
+{
+  "name": "Local Machine",
+  "type": "local",
+  "buildName": "Playwright Local Run",
+  "buildOrder": 1
+}
